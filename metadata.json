@@ -1,0 +1,6 @@
+{
+  "name": "HEXWRECK",
+  "description": "A chaotic 2D pixel-art physics arena brawler with destructible terrain, procedural animated wizards, dynamic 2D lighting, 10 physics spells, and synthesized retro audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
